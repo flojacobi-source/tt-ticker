@@ -1,5 +1,5 @@
 @echo off
+rem Startet den Ticker sichtbar in diesem Fenster. Fenster offen lassen; beenden mit Strg+C.
 cd /d "%~dp0"
-set /p LINK=Link zum Spielbericht einfuegen und Enter druecken:
-node ticker.mjs "%LINK%"
+node ticker.mjs --dauerhaft
 pause
